@@ -1,0 +1,15 @@
+.currency-list__table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.currency-list__table th,
+.currency-list__table td {
+    padding: 8px 10px;
+    border: 1px solid #d8d8d8;
+    text-align: left;
+}
+
+.currency-list__table th {
+    background: #f4f6f8;
+}

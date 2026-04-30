@@ -1,0 +1,16 @@
+.currency-filter__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: end;
+    margin-bottom: 20px;
+}
+
+.currency-filter label {
+    display: grid;
+    gap: 4px;
+}
+
+.currency-filter input {
+    min-width: 130px;
+}
